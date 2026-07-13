@@ -62,6 +62,3 @@ Instalando Instagram no iPhone usando a App Store
 
 Praticar os fundamentos da Programação Orientada a Objetos utilizando C# e .NET.
 
----
-
-Desenvolvido durante a Formação .NET da Digital Innovation One (DIO).
